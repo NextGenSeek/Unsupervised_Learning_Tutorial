@@ -62,3 +62,17 @@ COVID Machine Learning Tutorial
 (Logistic Regression, Random Forest, XGBoost, threshold tuning, model comparison)
 
 ---
+
+## Independent tutorial project
+
+This repository is an independent educational machine learning project. I was not involved in the original publication, dataset creation, or the authors’ analysis.
+
+The dataset is reused here solely as a publicly available real-world example for learning purposes. All steps, including model selection, evaluation strategy, and interpretations presented in this repository are my own work and are separate from the methods used in the original paper.
+
+The aim of this project is to demonstrate an end-to-end machine learning workflow using a realistic healthcare dataset.
+
+## References
+
+Zoabi, Y., Deri-Rozov, S., & Shomron, N. Machine learning-based prediction of COVID-19 diagnosis based on symptoms. npj Digital Medicine 4, 3 (2021).
+
+GitHub repository containing the public dataset used in this tutorial: https://github.com/nshomron/covidpred/tree/master
