@@ -71,6 +71,32 @@ The dataset is reused here solely as a publicly available real-world example for
 
 The aim of this project is to demonstrate an end-to-end machine learning workflow using a realistic healthcare dataset.
 
+## Important Note
+
+This repository is designed as an educational machine learning tutorial. The models and analyses shown here are intended to illustrate the principles of:
+
+- data exploration  
+- preprocessing  
+- feature engineering  
+- model building  
+- evaluation  
+- clustering and dimensionality reduction
+
+The workflows presented are simplified compared with production-grade machine learning systems.
+
+In real-world applications, additional work would normally be required, including:
+
+- deeper statistical validation  
+- more extensive hyperparameter optimisation  
+- careful feature selection  
+- bias and fairness assessment  
+- robustness testing  
+- external validation datasets  
+- deployment considerations  
+- continuous monitoring and retraining  
+
+The goal of this project is therefore not to provide a clinically deployable system, but rather to build a practical understanding of machine learning principles and common workflows using realistic data.
+
 ## References
 
 Zoabi, Y., Deri-Rozov, S., & Shomron, N. Machine learning-based prediction of COVID-19 diagnosis based on symptoms. npj Digital Medicine 4, 3 (2021).
