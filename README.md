@@ -7,6 +7,9 @@ Unlike supervised learning, unsupervised learning does **not** use the test resu
 This repository demonstrates how clustering and dimensionality reduction can be used to better understand symptom-based healthcare datasets.
 
 ---
+## Start the tutorial
+
+Continue to: [Data exploration](chapters/01.unsupervised_data_exploration.md)
 
 ## Dataset
 
