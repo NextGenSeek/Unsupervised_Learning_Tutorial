@@ -37,7 +37,7 @@ For convenience, a copy of the dataset used in this tutorial is also provided in
 
 - PCA (Principal Component Analysis)
 - t-SNE
-- UMAP *(optional)*
+- UMAP
 
 ### Cluster Evaluation
 
